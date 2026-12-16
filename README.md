@@ -1,12 +1,12 @@
-# Internship Offer Letter – Artho3D LLP
+# Internship Offer Letter – Arthro3D LLP
 
 ## About
 
-This repository contains my internship offer letter from **Artho3D LLP, Ahmedabad**, where I am working as a **Software Development and Testing, Medical Data Analysis Intern**.
+This repository contains my internship offer letter from **Arthro3D LLP, Ahmedabad**, where I am working as a **Software Development and Testing, Medical Data Analysis Intern**.
 
 ## Internship Details
 
-- **Company:** Artho3D LLP
+- **Company:** Arthro3D LLP
 - **Role:** Software Development and Testing, Medical Data Analysis Intern
 - **Location:** Ahmedabad, Gujarat, India
 - **Domain:** Software Development, Medical Imaging and Testing
